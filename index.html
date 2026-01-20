@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8">
+  <title>Novogodisni podaroci</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>✨ Dobredojdovte! Podgotviv edna prekrasna ponuda za vas! 🎁 Izberete go svojot uniken podarok, napravete screenshot i iskoristete go! Ova e odlicen nacin da si donesete radost i pozitivna energija. Kliknete na kopceto i otvorete ja svojata iznenaduvacka ponuda sega! 🎉✨</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Podarok 1</button>
+    <button class="gift-button" onclick="openGift(2)">Podarok 2</button>
+    <button class="gift-button" onclick="openGift(3)">Podarok 3</button>
+    <button class="gift-button" onclick="openGift(4)">Podarok 4</button>
+    <button class="gift-button" onclick="openGift(5)">Podarok 5</button>
+    <button class="gift-button" onclick="openGift(6)">Podarok 6</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+
+<script>
+const gifts = {
+  1: "📌 Dvoen prinos\nDobivate ekskluziven podarok — moznost da vlezete vo zdelka so mene i da dobijete dvoen prinos.\nToa znaci deka vasata standardna dobit se mnozi x1.5 i dobivate pogolem rezultat so ista suma.",
+
+  2: "📌 Pristap do strategijata \"Premium-prinos\"\nZapocnuvate so premium strategija — minimalen vlez i visok potencijal na dobit.\nPodarokot vi dava pristap do posilna strategija koja go zabrzhuva rastot na kapitalot.\nMinimalnata suma ostanuva ista. 🥇",
+
+  3: "📌 +30% na depozitot\nSistemot avtomatski vi dodava +30% vrz vasata suma.\nVnesuvate kolku sto sakate, a sistemot dodava ushte 30% bonus — depozitot vednas vi raste.\nNe e dozvolen vlez pod minimalnata suma. 🚀",
+
+  4: "📌 Paricen bonus +300...+400$\nIzberete suma za start, a po 2 casa dobivate dobit plus dopolnitelen bonus od 300 do 400 dolari.\nOvoj bonus avtomatski se dodava na vasata dobit.\nNe e dozvolen vlez pod minimalnata suma. 💰✨",
+
+  5: "📌 Zabrzan start + brz rast\nDobivate pristap do zabrzan start — prvata dobit pristignuva mnogu pobrzo od voobicajeno.\nSistemot ja skratuva cekanata i rezultatot go gledate porano.",
+
+  6: "📌 +20% na slednite tri investicii\nDobivate silen bonus — na slednite tri investicii ke vi dodavam +20% na dobit.\nToa znaci deka site tri raboti ke vi nosat pogolem prinos.\nZa da se aktivira ovoj podarok, prvata investicija treba da bide napravena denes.\nBonusot avtomatski vazhi za slednite tri raboti."
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+
+</body>
+</html>
